@@ -57,13 +57,12 @@ fun HelloForm() {
                 if (nuevoTexto.length <= 20) {
                     nombre = nuevoTexto
                 }
-                // Si tiene más de 20 caracteres, no se actualiza 'nombre'
-                // por lo que el texto en pantalla no cambia
+                
             },
             label = { Text("Escribe tu nombre", fontSize = 20.sp) },
             modifier = Modifier.fillMaxWidth(),
             singleLine = true,
-            // Opcional: Cambiar color del borde cuando llega al límite
+            
             isError = nombre.length == 20
         )
 
