@@ -72,7 +72,9 @@ HelloFormXML/
    - Si el nombre es **“lLeon”** (sin importar mayúsculas) → se muestra un mensaje **“especial”** junto con una imagen.  
    - En cualquier otro caso → se muestra **“Hola, <nombre>”**.  
 5. El teclado se **cierra automáticamente** al presionar el botón.  
-6. El botón se **desactiva si el campo de texto está vacío**.  
+6. El botón se **desactiva si el campo de texto está vacío**.
+
+<img src="demostracion.gif" alt="Demostración" width="700">
 
 ---
 
